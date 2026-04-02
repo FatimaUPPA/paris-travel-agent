@@ -1,0 +1,24 @@
+# YouTube data collection
+youtube-search-python
+youtube-transcript-api
+
+# DPR + vector database
+transformers
+torch
+faiss-cpu
+numpy
+pandas
+
+# Ollama local LLM
+ollama
+
+# CrewAI multi-agent
+crewai[tools]
+
+# ElevenLabs TTS
+langchain-community
+elevenlabs
+
+# Utilities
+python-dotenv
+tqdm

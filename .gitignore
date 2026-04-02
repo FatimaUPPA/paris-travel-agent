@@ -1,0 +1,5 @@
+.env
+venv/
+cache/
+*.mp3
+__pycache__/
